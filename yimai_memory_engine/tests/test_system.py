@@ -1,7 +1,7 @@
 import os
 import tempfile
 
-from openclaw_memory import MemorySystem
+from yimai_memory_engine import MemorySystem
 
 
 def _new_system():

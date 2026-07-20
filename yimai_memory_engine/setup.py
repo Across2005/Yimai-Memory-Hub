@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="openclaw_memory",
+    name="yimai_memory_engine",
     version="0.1.0",
     description="Local self-evolving Agent memory system",
     packages=find_packages(),

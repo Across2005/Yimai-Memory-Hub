@@ -54,4 +54,4 @@ timestamp, access_count, priority, status, last_accessed, feedback_score
 
 ## 参考资料
 - `scripts/memory_code_node.py`：可直接粘贴的 Coze 代码节点脚本（已实测跑通全链路：remember/recall/evolve/stats/check + 去重）。
-- 完整设计文档与本地原型见 `openclaw_memory/`（MoonBit 本地私有版见 `AL-world-moonbit/`）。
+- 完整设计文档与本地原型见 `yimai_memory_engine/`（MoonBit 本地私有版见 `AL-world-moonbit/`）。

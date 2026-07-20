@@ -8,7 +8,7 @@
 
 | 目录 | 说明 |
 | --- | --- |
-| `openclaw_memory/` | Python 本地原型：零依赖的自进化记忆引擎（记住 / 召回 / 矛盾剔除 / 自进化 / 统计） |
+| `yimai_memory_engine/` | Python 本地原型：零依赖的自进化记忆引擎（记住 / 召回 / 矛盾剔除 / 自进化 / 统计） |
 | `yimai-memory-skill/` | Coze 技能包：可直接粘贴进 Coze 代码节点的纯标准库脚本，承接「译脉·记忆中枢」云端技能 |
 
 ## 核心能力
@@ -23,7 +23,7 @@
 ## 部署方式
 
 - **Coze 技能**：将 `yimai-memory-skill/scripts/memory_code_node.py` 整段粘贴进 Coze 工作流代码节点即可使用（技能已发布：https://xiaping.coze.com/skill/7f2a8406-58a8-4338-963d-df53e867a78b）。
-- **本地引擎**：进入 `openclaw_memory/`，执行 `python setup.py install` 或 `install.bat`（Windows）后 `import openclaw_memory` 调用。
+- **本地引擎**：进入 `yimai_memory_engine/`，执行 `python setup.py install` 或 `install.bat`（Windows）后 `import yimai_memory_engine` 调用。
 
 ## 本地私有形态
 

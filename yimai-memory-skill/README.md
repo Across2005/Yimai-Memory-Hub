@@ -32,7 +32,7 @@ OpenClaw 创新挑战赛道 · 技能类提交物。面向翻译与国际传播�
 - 全部返回 `isSuccess=true` 且含 `result`/`store` 字段 → 可直接上 Coze 代码节点
 
 ## 与本地原型的区别
-本技能把 `openclaw_memory` 原型引擎的核心算法（分类/去重/矛盾检测/分级检索/自进化）**内联进 Coze 云端代码节点**，二者行为一致；记忆存于 Coze 工作流变量（方案 B），本地私有能力由 MoonBit 版（AL-world-moonbit）独立承接。
+本技能把 `yimai_memory_engine` 原型引擎的核心算法（分类/去重/矛盾检测/分级检索/自进化）**内联进 Coze 云端代码节点**，二者行为一致；记忆存于 Coze 工作流变量（方案 B），本地私有能力由 MoonBit 版（AL-world-moonbit）独立承接。
 
 ## 提交到 OpenClaw 创新赛道（技能类）清单
 - 项目类型：技能（Skills）

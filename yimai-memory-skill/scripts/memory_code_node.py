@@ -1,6 +1,6 @@
 # 译脉·记忆中枢（YiMai Memory Hub）— Coze 代码节点脚本（纯云端原生版 / 方案 B）
 # 产品：译脉·记忆中枢（OpenClaw 创新挑战赛道 · 技能类提交物）
-# 说明：本文件由 openclaw_memory 原型引擎算法内联而来，行为一致，可直接粘贴进 Coze 代码节点。
+# 说明：本文件由 yimai_memory_engine 原型引擎算法内联而来，行为一致，可直接粘贴进 Coze 代码节点。
 #
 # 部署方式（Coze 工作流）：
 #   1. 在 Bot 中新建「工作流」，拖入一个「代码节点」，语言选 Python。
