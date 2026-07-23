@@ -5,7 +5,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org)
 [![Hit@3](https://img.shields.io/badge/Hit%403-0.825-brightgreen)](./README.md)
 [![Zero deps](https://img.shields.io/badge/dependencies-zero-blue)](./yimai_prophecy.py)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
 ---
 
@@ -406,7 +406,7 @@ yimai_prophecy/
 ├── write_preliminary_docx.py
 ├── append_2dot0_to_docx.py
 ├── code_review_report.md
-└── LICENSE                  # Apache-2.0
+└── LICENSE                  # MIT
 ```
 
 Algorithm constants (weights/thresholds: `HEBB_LR`, `EDGE_DECAY`, `BETA`, `REC_TAU`, `MIN_GRAPH`, `CTX_WINDOW`, …) live at the top of `yimai_prophecy.py`.
@@ -444,7 +444,7 @@ Issues and pull requests are welcome. The repo's verification is `python yimai_p
 
 ## License
 
-Apache-2.0 — see [`LICENSE`](./LICENSE).
+MIT — see [`LICENSE`](./LICENSE).
 
 ---
 
