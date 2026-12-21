@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YiMai · Prophet — 多语言文档 / Multilingual Docs</title>
+<meta name="description" content="YiMai · Prophet 仓库说明多语言文档页，使用 translate.js 提供外文切换。">
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans",
+    "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.65;
+  color: #1f2328;
+  background: #ffffff;
+}
+.page { max-width: 1120px; margin: 0 auto; padding: 28px 24px 80px; }
+.hero {
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+  background: #f6f8fa;
+}
+.hero h1 { margin: 0 0 6px; font-size: 1.55rem; }
+.hero p { margin: 6px 0; }
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #ffffff;
+  background: #1f883d;
+  margin-right: 6px;
+}
+.attribution {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #afb8c1;
+  font-size: 0.95rem;
+}
+.attribution a { color: #0969da; }
+#readme {
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  padding: 8px 28px 28px;
+  overflow-wrap: anywhere;
+}
+#readme h1, #readme h2 { border-bottom: 1px solid #d8dee4; padding-bottom: 6px; }
+#readme table { border-collapse: collapse; display: block; overflow-x: auto; }
+#readme th, #readme td { border: 1px solid #d0d7de; padding: 6px 10px; }
+#readme th { background: #f6f8fa; }
+#readme code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: #f6f8fa;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+#readme pre {
+  background: #f6f8fa;
+  padding: 12px 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+#readme pre code { background: transparent; padding: 0; }
+#readme img { max-width: 100%; }
+#readme a { color: #0969da; }
+.footer-note {
+  margin-top: 22px;
+  font-size: 0.9rem;
+  color: #57606a;
+}
+@media (prefers-color-scheme: dark) {
+  body { color: #e6edf3; background: #0d1117; }
+  .hero, #readme, #readme th, #readme code, #readme pre {
+    background: #161b22;
+    border-color: #30363d;
+  }
+  #readme h1, #readme h2, #readme th, #readme td { border-color: #30363d; }
+  #readme a, .attribution a { color: #58a6ff; }
+  .attribution { border-top-color: #30363d; }
+  #readme pre { border-color: #30363d; }
+  .footer-note { color: #8b949e; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <h1>译脉·先知 (YiMai · Prophet) 多语言文档</h1>
+    <p>
+      本页由仓库中文 <code>README.md</code> 自动生成，并接入
+      <a href="https://github.com/xnx3/translate" rel="noopener">translate.js</a>
+      提供多语言自动切换（页面底部语言选择）。
+      English / 日本語 / Deutsch / Français / Русский / 한국어 等可用浏览器切换。
+    </p>
+    <div class="attribution">
+      <span class="badge">MIT</span>
+      感谢 <strong>translate.js</strong> 作者
+      <strong>管雷鸣（xnx3）</strong> 对本项目的关注与宣传帮助。
+      上游仓库：<a href="https://github.com/xnx3/translate" rel="noopener">https://github.com/xnx3/translate</a>
+      · 开源许可：<strong>MIT</strong>
+      （本地副本 <code>docs/vendor/translate.js/LICENSE</code>）。
+    </div>
+  </div>
+  <main id="readme">
+<h1 id="yimaiprophet-python">译脉·先知 (YiMai·Prophet) · 预知记忆网络引擎（Python 原版）</h1>
+<blockquote>
+<p>一套<strong>带预测能力的记忆网络</strong>——让本地智能体记住工作流，并在遇到同类任务时<strong>预测下一步需求</strong>、给出可白盒解释的路径。这是「译脉·先知 2.0 预知记忆网络」引擎的 <strong>Python 零依赖原版实现</strong>（MoonBit 版为其同算法移植）。</p>
+<p>📂 本引擎代码位于仓库子目录 <code>yimai-prophecy/</code>。下文 Quick Start 与「Reproduce」命令均在该目录执行（已用 <code>cd yimai-prophecy</code> 标注）；模块导入请在 <code>yimai-prophecy/</code> 目录下运行，或将该目录加入 <code>PYTHONPATH</code>。</p>
+</blockquote>
+<p><a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB"></a>
+<a href="https://github.com/Across2005/Yimai-Memory-Hub/blob/main/./yimai-prophecy/README.md"><img alt="Hit@3" src="https://img.shields.io/badge/Hit%403-0.825-brightgreen"></a>
+<a href="https://github.com/Across2005/Yimai-Memory-Hub/blob/main/./yimai-prophecy/yimai_prophecy.py"><img alt="Zero deps" src="https://img.shields.io/badge/dependencies-zero-blue"></a>
+<a href="https://github.com/Across2005/Yimai-Memory-Hub/blob/main/./yimai-prophecy/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue"></a></p>
+<hr>
+<h2 id="table-of-contents">Table of Contents</h2>
+<ul>
+<li><a href="#multilingual-support">Multilingual Support</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#how-it-works-d1d8">How it works (D1–D8)</a></li>
+<li><a href="#installation">Installation</a></li>
+<li><a href="#quick-start">Quick Start</a></li>
+<li><a href="#real-world-scenario-live-demo-transcript">Real-world scenario (live demo transcript)</a></li>
+<li><a href="#api-reference">API Reference</a></li>
+<li><a href="#data-formats">Data Formats</a></li>
+<li><a href="#evaluation--test-results">Evaluation &amp; Test Results</a></li>
+<li><a href="#domain-usage-cases-verified-5-round-runs">Domain Usage Cases (verified 5-round runs)</a></li>
+<li><a href="#semantic-notes--known-limitations">Semantic notes &amp; known limitations</a></li>
+<li><a href="#project-structure">Project structure</a></li>
+<li><a href="#for-agents--integration">For Agents / Integration</a></li>
+<li><a href="#contributing">Contributing</a></li>
+<li><a href="#license">License</a></li>
+<li><a href="#acknowledgements">Acknowledgements</a></li>
+</ul>
+<hr>
+<h2 id="multilingual-support">Multilingual Support</h2>
+<p>🌐 Thanks to <strong>Guan Leiming (管雷鸣, xnx3)</strong>, author of <a href="https://github.com/xnx3/translate">translate.js</a>, for his attention and help promoting this project.</p>
+<ul>
+<li><strong>What it does</strong>: translate.js is an open-source, web-oriented AI i18n plugin (npm: <code>i18n-jsautotranslate</code>). With a few lines of JavaScript it scans the DOM and translates a Chinese page into 100+ languages—no page rewrite, no language configuration files, no API key required. It supports browser-language detection, term/region customization, cached preloading, SEO-friendly rendering, and private deployment.</li>
+<li><strong>Open-source license</strong>: <strong>MIT License</strong> (Copyright (c) 2025 xnx3) — permanently free and open source, allowing use, modification, distribution, and commercial use; the upstream license text is kept at <code>docs/vendor/translate.js/LICENSE</code>.</li>
+<li><strong>Upstream repository</strong>: <a href="https://github.com/xnx3/translate">https://github.com/xnx3/translate</a> (Gitee mirror: <a href="https://gitee.com/mail_osc/translate">https://gitee.com/mail_osc/translate</a>)</li>
+<li><strong>How this repository integrates it</strong>: <code>docs/index.html</code> is generated from <code>README.md</code> by <code>tools/build_i18n_docs.py</code>; the page loads the local copy <code>docs/vendor/translate.js/translate.js</code> with source language <code>chinese_simplified</code> and the <code>client.edge</code> channel. Once GitHub Pages is enabled for the <code>/docs</code> directory, readers can switch languages from the selector at the bottom of the page. Re-run <code>python tools/build_i18n_docs.py</code> after updating the README.</li>
+</ul>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Predictive memory network</strong> — remembers workflows and predicts the most likely next step before the user asks.</li>
+<li><strong>White-box explainability</strong> — every <code>predict</code>/<code>explain</code> returns the concrete node/edge/transition path, never a black box.</li>
+<li><strong>Semantic recall</strong> — given a new source sentence, activates a spreading network to recall the <em>exact</em> bilingual terms/sentences that keep terminology consistent.</li>
+<li><strong>Cold-start generalization</strong> — role-level abstraction (D8) induces domain-independent process skeletons, so an unseen project still gets a sensible next step.</li>
+<li><strong>Zero third-party dependencies</strong> — pure Python stdlib (<code>json/math/re/time/random/collections/datetime</code>); nothing to <code>pip install</code>.</li>
+<li><strong>Serializable</strong> — full engine state exports/imports as JSON for persistence and cross-session restore.</li>
+<li><strong>Coze-ready</strong> — single file can be <strong>pasted directly into a Coze Python code node</strong>, or imported as a module; state flows in/out via <code>args["state"]</code>.</li>
+</ul>
+<hr>
+<h2 id="how-it-works-d1d8">How it works (D1–D8)</h2>
+<p>The engine is a neuro-inspired memory network. Eight modules map directly to functions in <code>yimai_prophecy.py</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Algorithm</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>D1 Synaptic graph</strong></td>
+<td>Hebbian <code>w ← w + LR·(1−w)</code></td>
+<td>Co-occurrence creates edges; weights decay over time.</td>
+</tr>
+<tr>
+<td><strong>D2 Activation spread</strong></td>
+<td>Multi-hop <code>a·w·decay</code></td>
+<td>Seed node → activate similar nodes → recall by spreading.</td>
+</tr>
+<tr>
+<td><strong>D3 Forward model</strong></td>
+<td>1st-order Markov <code>src→{dst:count}</code></td>
+<td>Predict next step by accumulating context-weighted transitions.</td>
+</tr>
+<tr>
+<td><strong>D4 Value pricing</strong></td>
+<td><code>V = α·U_past + β·U_pred + γ·C_graph + δ·R − ε·Cost</code></td>
+<td>β=0.45 dominates — predicted-hit value ranks highest.</td>
+</tr>
+<tr>
+<td><strong>D5 Episode sequence</strong></td>
+<td>episode log</td>
+<td>Records sequences for consolidation replay.</td>
+</tr>
+<tr>
+<td><strong>D6 Consolidation</strong></td>
+<td>prune + constraint-contract snapshot</td>
+<td>Meta-cognitive <code>explore</code> control; contract roll-back via <code>restore</code>.</td>
+</tr>
+<tr>
+<td><strong>D7 Uncertainty</strong></td>
+<td>distribution entropy</td>
+<td>Emits <code>confidence</code> / <code>uncertainty</code>.</td>
+</tr>
+<tr>
+<td><strong>D8 Concept abstraction</strong></td>
+<td>role-level transitions (cold-start)</td>
+<td>First-N-char role key induces cross-topic rules.</td>
+</tr>
+<tr>
+<td>Meta-cognition</td>
+<td><code>explore</code> adapts to rolling hit-rate</td>
+<td>Exploitation vs. exploration self-tuning.</td>
+</tr>
+<tr>
+<td>Perceptron → D4</td>
+<td><code>reward(id, score)</code></td>
+<td>Success/failure signal injected into predictive value.</td>
+</tr>
+<tr>
+<td>Constraint contract</td>
+<td>snapshot before <code>consolidate</code></td>
+<td><code>restore()</code> rolls back accidental deletions.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recency:</strong> the Python original uses wall-clock <code>time.time()</code> for freshness decay (<code>REC_TAU</code> ≫ normal steps, so <code>exp(-dt/TAU)</code> ≈ 1 at typical scale). The MoonBit port substitutes a logical clock for full determinism — see <a href="#semantic-notes--known-limitations">Semantic notes</a>.</p>
+<hr>
+<h2 id="installation">Installation</h2>
+<p>Single file, zero dependencies. Requires <strong>Python 3.10+</strong>.</p>
+<pre><code class="language-bash"># Option A — run the bundled demo locally
+cd yimai-prophecy
+python yimai_prophecy.py
+
+# Option B — import as a module in your own agent
+# (run from the yimai-prophecy/ directory, or add it to PYTHONPATH)
+from yimai_prophecy import ProphecyEngine
+eng = ProphecyEngine()
+
+# Option C — Coze: paste the whole file into a Python code node
+#            (entry function is `main(args)`); no pip install needed.
+</code></pre>
+<hr>
+<h2 id="quick-start">Quick Start</h2>
+<p><strong>As a module</strong> (recommended for local agents — run from <code>yimai-prophecy/</code>):</p>
+<pre><code class="language-python">from yimai_prophecy import ProphecyEngine
+
+eng = ProphecyEngine()
+
+# 1) observe() records real steps in order; the engine maintains a
+#    context window and a 1st-order Markov transition model internally.
+eng.observe(&quot;解析源文件结构&quot;, &quot;step&quot;)
+eng.observe(&quot;提取核心术语表并锁定&quot;, &quot;step&quot;)
+eng.observe(&quot;生成双语对照草稿&quot;, &quot;step&quot;)
+
+# 2) predict Top-3 most likely next steps from current context.
+pred = eng.predict(3)
+print(pred[&quot;predictions&quot;])        # e.g. [{'text':'质检术语与风格一致性','prob':0.6x,'path':[...]}]
+print(pred[&quot;confidence&quot;])         # 0.6x
+print(pred[&quot;uncertainty&quot;])        # entropy of the distribution
+
+# 3) recall: given a query, return related memories (with activation + path).
+hits = eng.recall(&quot;术语&quot;, 5)
+for h in hits:
+    print(h[&quot;text&quot;], h[&quot;score&quot;], h[&quot;via_edges&quot;])
+
+# 4) persist &amp; restore.
+snap = eng.to_json()
+eng2 = ProphecyEngine.from_json(snap)
+</code></pre>
+<p><strong>As a Coze code node</strong> (state crosses calls via <code>args["state"]</code>):</p>
+<pre><code class="language-python"># Step 1 (no prior state)
+r = main({&quot;action&quot;: &quot;observe&quot;, &quot;text&quot;: &quot;新建翻译项目：X&quot;, &quot;type&quot;: &quot;instruction&quot;})
+state = r[&quot;state&quot;]
+
+# Step 2: predict next and pass state back
+r = main({&quot;action&quot;: &quot;predict&quot;, &quot;k&quot;: 3, &quot;state&quot;: state})
+print(r[&quot;predictions&quot;])          # e.g. [{'text':'提取核心术语表并锁定','prob':0.39,...}]
+state = r[&quot;state&quot;]
+
+# continue observe / recall / explain / stats ...
+</code></pre>
+<blockquote>
+<p><code>observe(text, mtype)</code> builds edges/transitions from the current context window. To control co-occurrence manually, call <code>remember(text, mtype, ctx)</code> with an explicit <code>ctx</code> list.</p>
+</blockquote>
+<hr>
+<h2 id="real-world-scenario-live-demo-transcript">Real-world scenario (live demo transcript)</h2>
+<p>The transcript below is the <strong>verbatim output of <code>python yimai_prophecy.py</code></strong> (seeded deterministic — identical on every run). It shows the engine trained on the canonical 6-step translation pipeline across multiple real topics (新能源汽车白皮书, 医疗器械说明书, …).</p>
+<p><strong>Known-project replay — observe a project name, predict the next step:</strong></p>
+<pre><code>当前上下文: ['提取核心术语表并锁定', '对齐术语风格：正式技术中性', '按章节分段翻译',
+            '质检术语与风格一致性', '导出中英双语交付物', '新建翻译项目：新能源汽车白皮书']
+预测 Top-3:
+  - 0.396 提取核心术语表并锁定        | path: [['m1', 1.0]]
+  - 0.176 导出中英双语交付物          | path: [['m5', 1.0]]
+  - 0.099 质检术语与风格一致性        | path: [['m4', 1.0]]
+</code></pre>
+<p><strong>Cold-start generalization — a brand-new theme still gets a sensible next step via D8 role abstraction:</strong></p>
+<pre><code>预测 Top-3:
+  - 0.547 提取核心术语表并锁定        | path: [['m1', 0.889], ['m14(role)', 0.985]]
+  - 0.123 导出中英双语交付物          | path: [['m5', 1.0]]
+  - 0.055 质检术语与风格一致性        | path: [['m4', 1.0]]
+</code></pre>
+<p><strong>Consolidation replay (offline prune + meta-cognitive re-weight):</strong></p>
+<pre><code>固化重放 (prune):
+{ &quot;pruned&quot;: 0, &quot;nodes&quot;: 14, &quot;edges&quot;: 128, &quot;explore&quot;: 0.0, &quot;recent_hit_rate&quot;: 0.82 }
+</code></pre>
+<blockquote>
+<p>The engine is a <strong>Predictive Translation Memory (Predictive TM)</strong>: it excels at recalling the <em>exact</em> bilingual terms/sentences it has seen and at predicting the <em>next workflow step</em>. On a free-form new source paragraph with no matching modelled step, <code>predict</code> falls back to the highest-value "project anchor" node — by design, not a defect. Integrate it as a <em>"translation memory + next-step hint"</em> component, not a <em>"free-text writer"</em>.</p>
+</blockquote>
+<hr>
+<h2 id="api-reference">API Reference</h2>
+<p>Two layers are exposed.</p>
+<p><strong>(1) <code>ProphecyEngine</code> class methods</strong> (for module/agent use):</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Signature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>make</code> / <code>__init__</code></td>
+<td><code>ProphecyEngine()</code></td>
+<td>Create an empty engine.</td>
+</tr>
+<tr>
+<td><code>remember</code></td>
+<td><code>(text, mtype="fact", ctx=None) -&gt; str</code></td>
+<td>Write/dedupe a memory node, build co-occurrence synapse, return node id.</td>
+</tr>
+<tr>
+<td><code>observe</code></td>
+<td><code>(text, mtype="fact") -&gt; str</code></td>
+<td>Record a real next step: remember + update transition + hit accounting + advance context.</td>
+</tr>
+<tr>
+<td><code>predict</code></td>
+<td><code>(k=3) -&gt; dict</code></td>
+<td>Predict Top-K next steps from context window; returns <code>predictions</code>/<code>confidence</code>/<code>uncertainty</code>.</td>
+</tr>
+<tr>
+<td><code>recall</code></td>
+<td><code>(query, k=5) -&gt; list</code></td>
+<td>Activation-spread associative recall; returns memory + <code>score</code>/<code>activation</code>/<code>via_edges</code>.</td>
+</tr>
+<tr>
+<td><code>consolidate</code></td>
+<td><code>(prune=False) -&gt; dict</code></td>
+<td>Consolidation replay: decay, recompute value, optional prune, meta-cognitive <code>explore</code>.</td>
+</tr>
+<tr>
+<td><code>restore</code></td>
+<td><code>() -&gt; dict</code></td>
+<td>Roll back to the pre-consolidation snapshot (constraint contract).</td>
+</tr>
+<tr>
+<td><code>reward</code></td>
+<td><code>(mid, score) -&gt; bool</code></td>
+<td>Success/failure feedback (score∈[-1,1]) into predictive value.</td>
+</tr>
+<tr>
+<td><code>explain</code></td>
+<td><code>(mid) -&gt; dict</code></td>
+<td>White-box explanation of a node's edges/transitions/hit-rate.</td>
+</tr>
+<tr>
+<td><code>end_episode</code></td>
+<td><code>() -&gt; None</code></td>
+<td>End the current episode sequence.</td>
+</tr>
+<tr>
+<td><code>stats_view</code></td>
+<td><code>() -&gt; dict</code></td>
+<td>Node/edge/episode counts, type distribution, avg predictive value.</td>
+</tr>
+<tr>
+<td><code>to_json</code></td>
+<td><code>() -&gt; dict</code></td>
+<td>Export full engine state (persistence).</td>
+</tr>
+<tr>
+<td><code>from_json</code></td>
+<td><code>(data) -&gt; ProphecyEngine</code> (classmethod)</td>
+<td>Restore engine state from JSON.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(2) Coze dispatcher <code>main(args)</code></strong> — wraps the class for a stateless code node. State crosses calls via <code>args["state"]</code> (auto <code>from_json</code> in / <code>to_json</code> out).</p>
+<table>
+<thead>
+<tr>
+<th><code>action</code></th>
+<th>Params</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>remember</code></td>
+<td><code>text, type, ctx?</code></td>
+<td>Write + semantic dedupe + auto edge.</td>
+</tr>
+<tr>
+<td><code>observe</code></td>
+<td><code>text, type</code></td>
+<td>Record "the next step that happened" + transition edge + hit accounting.</td>
+</tr>
+<tr>
+<td><code>recall</code></td>
+<td><code>text, k?</code></td>
+<td>Activation-spread associative recall (with <code>via_edges</code>).</td>
+</tr>
+<tr>
+<td><code>predict</code></td>
+<td><code>k?</code></td>
+<td>Predict next need (<code>prob</code>/<code>path</code>/<code>confidence</code>/<code>uncertainty</code>).</td>
+</tr>
+<tr>
+<td><code>explain</code></td>
+<td><code>id</code></td>
+<td>Replay a memory's lineage (white-box auditable).</td>
+</tr>
+<tr>
+<td><code>evolve</code> / <code>consolidate</code></td>
+<td><code>prune?</code></td>
+<td>Consolidation replay: prune / re-weight / meta-cognitive tuning.</td>
+</tr>
+<tr>
+<td><code>reward</code></td>
+<td><code>id, score</code></td>
+<td>Perceptron: inject success/failure (score∈[-1,1]) into D4 value.</td>
+</tr>
+<tr>
+<td><code>restore</code></td>
+<td>—</td>
+<td>Constraint contract: roll back pre-consolidation snapshot.</td>
+</tr>
+<tr>
+<td><code>stats</code></td>
+<td>—</td>
+<td>Node/edge/hit-rate/avg predictive value metrics.</td>
+</tr>
+<tr>
+<td><code>end_episode</code></td>
+<td>—</td>
+<td>End an episode sequence.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="data-formats">Data Formats</h2>
+<h3 id="engine-persistence-to_json-from_json">Engine persistence (<code>to_json</code> / <code>from_json</code>)</h3>
+<pre><code class="language-json">{
+  &quot;memories&quot;:   { &quot;m1&quot;: { &quot;id&quot;:&quot;m1&quot;, &quot;text&quot;:&quot;解析源文件结构&quot;, &quot;type&quot;:&quot;step&quot;,
+                          &quot;vec&quot;:{...}, &quot;created&quot;:1, &quot;last_used&quot;:3, &quot;use_count&quot;:2,
+                          &quot;feedback&quot;:0, &quot;edges&quot;:{&quot;m2&quot;:0.30},
+                          &quot;predictive_value&quot;:0.42, &quot;hit_count&quot;:1, &quot;predict_count&quot;:1 } },
+  &quot;transitions&quot;: { &quot;m1&quot;: {&quot;m2&quot;:1.0} },
+  &quot;episodes&quot;:    [[&quot;m1&quot;,&quot;m2&quot;,&quot;m3&quot;]],
+  &quot;context&quot;:     [&quot;m1&quot;,&quot;m2&quot;,&quot;m3&quot;],
+  &quot;stats&quot;:       { &quot;preds&quot;:1, &quot;hits&quot;:1, &quot;remembers&quot;:3, &quot;evolutions&quot;:0 },
+  &quot;seq&quot;: 3, &quot;explore&quot;: 0.0, &quot;snapshot&quot;: {}, &quot;role_trans&quot;: {}, &quot;role_index&quot;: {}
+}
+</code></pre>
+<h3 id="predictk-returns"><code>predict(k)</code> returns</h3>
+<pre><code class="language-json">{
+  &quot;predictions&quot;: [
+    { &quot;id&quot;:&quot;m4&quot;, &quot;text&quot;:&quot;生成双语对照草稿&quot;, &quot;prob&quot;:0.62,
+      &quot;path&quot;: [ [&quot;m3&quot;, 1.0] ] }
+  ],
+  &quot;confidence&quot;: 0.62,
+  &quot;uncertainty&quot;: 0.41
+}
+</code></pre>
+<h3 id="recallquery-k-returns-list"><code>recall(query, k)</code> returns (list)</h3>
+<pre><code class="language-json">[
+  { &quot;id&quot;:&quot;m2&quot;, &quot;text&quot;:&quot;提取核心术语表并锁定&quot;, &quot;type&quot;:&quot;step&quot;,
+    &quot;score&quot;:0.71, &quot;activation&quot;:1.0, &quot;via_edges&quot;: [ [&quot;m1&quot;, 0.30] ] }
+]
+</code></pre>
+<hr>
+<h2 id="evaluation-test-results">Evaluation &amp; Test Results</h2>
+<p>All numbers below are produced by <code>python yimai_prophecy.py</code> and are <strong>reproducible</strong> (the demo seeds <code>random.seed(7)</code>).</p>
+<p><strong>Live demo headline:</strong> <code>predict calls : 382</code>, <strong><code>hit rate : 0.825</code></strong> (stats_view <code>predict_hit_rate = 0.8246</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Batch Hit@3 (prediction hit rate)</td>
+<td>✅</td>
+<td><code>0.825</code> over 382 predict calls (target ≥ 0.60)</td>
+</tr>
+<tr>
+<td>Known-project replay predicts correct next</td>
+<td>✅</td>
+<td>observe <code>新建翻译项目：新能源汽车白皮书</code> → Top1 <code>提取核心术语表并锁定</code> (0.396)</td>
+</tr>
+<tr>
+<td>Cold-start generalization (D8)</td>
+<td>✅</td>
+<td>unseen theme → Top1 <code>提取核心术语表并锁定</code> (0.547) via <code>m14(role)</code></td>
+</tr>
+<tr>
+<td>Recall degradation</td>
+<td>✅ 100%</td>
+<td>when nodes <code>&lt; MIN_GRAPH(4)</code>, falls back to pure cosine Top-K, always returns</td>
+</tr>
+<tr>
+<td>Consolidation keeps core memory</td>
+<td>✅</td>
+<td>13→14 nodes after <code>consolidate</code>, <code>recent_hit_rate = 0.82</code></td>
+</tr>
+<tr>
+<td>Coze entry loop (state in/out)</td>
+<td>✅</td>
+<td><code>main</code> returns <code>state</code> on every action; round-trips via <code>from_json</code>/<code>to_json</code></td>
+</tr>
+<tr>
+<td>reward feedback</td>
+<td>✅</td>
+<td><code>reward(id, score)</code> injects signal into predictive value (verified in demo)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Note: the earlier README recorded <code>Hit@3 = 0.806</code>; the current live run reports <code>0.825</code>. The engine is seeded-deterministic, so <code>0.825</code> is the value to cite going forward.</p>
+</blockquote>
+<p>Reproduce:</p>
+<pre><code class="language-bash">cd yimai-prophecy
+python yimai_prophecy.py     # training → Hit@3 → replay prediction → D8 cold-start → consolidate → reward → restore
+</code></pre>
+<hr>
+<h2 id="domain-usage-cases-verified-5-round-runs">Domain Usage Cases (verified 5-round runs)</h2>
+<p>The Coze share pages are login-gated JS SPAs that automation could not scrape (only link #2's title "译脉先知_民航翻译测试报告" was retrievable). Per the project's "查证溯源、不瞎猜" rule, <strong>no Coze content is invented here</strong>. Instead, three real, verifiable usage cases were generated by driving the actual engine — <strong>文学 / 前沿科技 / 医药, 5 rounds each</strong> — with bilingual translation content + a domain glossary.</p>
+<p>Every transcript below is the <strong>verbatim output of <code>python domain_scenario_demo.py</code></strong> (seeded deterministic, <code>random.seed(20260723)</code>; identical on every run). Each domain converges to <strong>16 nodes, 210 edges, Hit@3 = 0.727</strong> after 5 project episodes.</p>
+<h3 id="literature-5-rounds">文学 (Literature) — 5 rounds</h3>
+<p>Workflow: 启动项目 → 提取专有名词(人名/地名/意象) → 对齐文学风格(修辞韵律) → 分段翻译 → 处理对白/独白 → 质检 → 导出.
+Glossary: <code>主人公→protagonist</code>, <code>叙事视角→narrative perspective</code>, <code>隐喻→metaphor</code>, <code>意象→imagery</code>, <code>章节回目→chapter</code>.</p>
+<p><strong>Recall</strong> — given a source line <em>"译文需体现主人公面对命运时使用的隐喻与意象"</em>, the engine surfaces the exact bilingual glossary (top-3, tied score 0.6030):</p>
+<pre><code>· score=0.6030 激活=1.0000 | 意象 → imagery
+· score=0.6030 激活=1.0000 | 隐喻 → metaphor
+· score=0.6030 激活=1.0000 | 主人公 → protagonist
+</code></pre>
+<p><strong>Predict next step</strong> — replay a trained project <code>长篇科幻《星渊》</code>, the engine predicts the correct next workflow step (<code>提取专有名词</code>), with a white-box <code>path</code> from the project node <code>m1</code> plus the D8 role rule <code>m1(role)</code>:</p>
+<pre><code>· p=0.4954 | 提取专有名词：人名、地名、意象 | path=[['m1', 1.0], ['m1(role)', 1.0]]
+· p=0.1468 | 导出双语对照文本               | path=[['m11', 1.0]]
+· p=0.0826 | 质检文学性与一致性             | path=[['m10', 1.0]]
+</code></pre>
+<p><strong>Cold-start</strong> — an <em>unseen</em> project <code>诗歌集《潮汐表》</code> still generalizes to the right next step via D8 role abstraction:</p>
+<pre><code>· p=0.3767 | 提取专有名词：人名、地名、意象
+· p=0.2123 | 启动文学翻译项目：诗歌集《潮汐表》
+· p=0.1233 | 导出双语对照文本
+</code></pre>
+<p><strong>Explain (white-box)</strong> — the recalled term node <code>意象 → imagery</code> shows its lineage: 15 out-edges, with strong Hebbian ties (weight 0.832) to the two <code>提取专有名词</code>/<code>对齐文学风格</code> steps from co-occurrence:</p>
+<pre><code>预测价值=0.4329 命中率=0.000 出边数=15
+出边(邻居→权重): [('m1', 0.3), ('m2', 0.832), ('m3', 0.832)]
+</code></pre>
+<h3 id="frontier-tech-5-rounds">前沿科技 (Frontier Tech) — 5 rounds</h3>
+<p>Workflow: 启动项目 → 提取核心术语表并锁定 → 对齐术语风格(正式技术中性) → 分段翻译 → 处理公式/图表/代码 → 质检 → 导出.
+Glossary: <code>大语言模型→large language model (LLM)</code>, <code>神经网络→neural network</code>, <code>量子比特→qubit</code>, <code>推理→inference</code>, <code>泛化能力→generalization</code>.</p>
+<p><strong>Recall</strong> — source <em>"文中需统一大语言模型的推理与泛化表述"</em>:</p>
+<pre><code>· score=0.6030 激活=1.0000 | 泛化能力 → generalization
+· score=0.6030 激活=1.0000 | 推理 → inference
+· score=0.6030 激活=1.0000 | 大语言模型 → large language model (LLM)
+</code></pre>
+<p><strong>Predict</strong> (replay <code>AI 安全白皮书</code>) → Top1 <code>提取核心术语表并锁定</code> (p=0.4954, path <code>['m1', 1.0]/['m1(role)', 1.0]</code>).
+<strong>Cold-start</strong> (<code>光子计算芯片手册</code>) → Top1 <code>提取核心术语表并锁定</code> (p=0.3767).
+<strong>Explain</strong> (<code>泛化能力 → generalization</code>): 预测价值=0.4329, 出边数=15, 出边 <code>[('m1', 0.51), ('m2', 0.832), ('m3', 0.832)]</code>.</p>
+<h3 id="medicine-5-rounds">医药 (Medicine) — 5 rounds</h3>
+<p>Workflow: 启动项目 → 提取核心术语表(解剖与病理) → 对齐术语风格(严谨合规) → 分段翻译 → 核对剂量/禁忌/不良反应 → 质检 → 导出.
+Glossary: <code>生物相容性→biocompatibility</code>, <code>灭菌→sterilization</code>, <code>禁忌症→contraindication</code>, <code>药代动力学→pharmacokinetics</code>, <code>不良反应→adverse reaction</code>.</p>
+<p><strong>Recall</strong> — source <em>"段落需说明材料的生物相容性与灭菌要求"</em>:</p>
+<pre><code>· score=0.6030 激活=1.0000 | 灭菌 → sterilization
+· score=0.6030 激活=1.0000 | 生物相容性 → biocompatibility
+· score=0.4596 激活=1.0000 | 启动医药翻译项目：心血管器械说明书
+</code></pre>
+<p><strong>Predict</strong> (replay <code>心血管器械说明书</code>) → Top1 <code>提取核心术语表：解剖与病理</code> (p=0.4954).
+<strong>Cold-start</strong> (<code>基因治疗申报资料</code>) → Top1 <code>提取核心术语表：解剖与病理</code> (p=0.3767).
+<strong>Explain</strong> (<code>灭菌 → sterilization</code>): 预测价值=0.4329, 出边数=15, 出边 <code>[('m1', 0.3), ('m2', 0.832), ('m3', 0.832)]</code>.</p>
+<h3 id="cross-domain-summary">Cross-domain summary</h3>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Nodes</th>
+<th>Edges</th>
+<th>Hit@3</th>
+<th>Recall (glossary in top-3)</th>
+<th>Predict next-step</th>
+<th>Cold-start (D8)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文学</td>
+<td>16</td>
+<td>210</td>
+<td>0.727</td>
+<td>✅ 3/3 terms</td>
+<td>✅ <code>提取专有名词</code></td>
+<td>✅ generalizes</td>
+</tr>
+<tr>
+<td>前沿科技</td>
+<td>16</td>
+<td>210</td>
+<td>0.727</td>
+<td>✅ 3/3 terms</td>
+<td>✅ <code>提取核心术语表并锁定</code></td>
+<td>✅ generalizes</td>
+</tr>
+<tr>
+<td>医药</td>
+<td>16</td>
+<td>210</td>
+<td>0.727</td>
+<td>✅ 3/3 terms</td>
+<td>✅ <code>提取核心术语表：解剖与病理</code></td>
+<td>✅ generalizes</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Honest notes on the numbers:</strong>
+- <strong>Hit@3 per domain = 0.727</strong>, slightly below the cross-domain demo's <code>0.825</code>. Reason: each round interleaves 5 glossary <code>fact</code> nodes into the workflow, which adds transitions and lowers the next-step prediction hit-rate. Still well above the <code>≥ 0.60</code> bar.
+- <strong>Glossary nodes show <code>hit_rate = 0.000</code></strong> in <code>explain</code>. This is expected: glossary terms are <em>recalled</em> facts (surfaced by <code>recall</code>), not <em>predicted</em> next-steps, so they never enter the prediction hit-accounting. It is not a defect — it reflects the engine's two distinct jobs (predict workflow vs. recall terms).
+- The engine behaves as a <strong>Predictive Translation Memory</strong>: it excels at (a) recalling the exact bilingual terms it has seen and (b) predicting the next workflow step — including for an unseen project via D8. It is not a free-text continuation model.</p>
+</blockquote>
+<p>Reproduce:</p>
+<pre><code class="language-bash">cd yimai-prophecy
+python domain_scenario_demo.py   # 3 domains × 5 rounds → recall / predict / cold-start / explain
+</code></pre>
+<hr>
+<h3 id="also-published-on-coze-verification-status">Also published on Coze (verification status)</h3>
+<p>译脉·先知 is also live as Coze share links; listed with honest status (login-gated SPAs, not auto-scraped):</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Coze 共享链接</th>
+<th>已核实标题 / 状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>https://www.coze.cn/s/REimMOeY8-I/</td>
+<td>⚠️ 登录态 JS 渲染，仅取到通用标题，正文未抓取</td>
+</tr>
+<tr>
+<td>2</td>
+<td>https://www.coze.cn/s/Y9KyN29SSvQ/</td>
+<td>✅ 已核实标题：<strong>译脉先知_民航翻译测试报告</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>https://www.coze.cn/s/PMMUGuxhJIo/</td>
+<td>⚠️ 登录态 JS 渲染，仅取到通用标题，正文未抓取</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="semantic-notes-known-limitations">Semantic notes &amp; known limitations</h2>
+<ul>
+<li><strong>Recency uses wall-clock time:</strong> the Python original calls <code>time.time()</code> for freshness decay, whereas the MoonBit port uses a logical clock. With real timestamps this correctly reflects actual recency; the seeded demo is deterministic.</li>
+<li><strong>Recall degradation:</strong> when memory nodes <code>&lt; MIN_GRAPH(4)</code>, <code>recall</code> falls back to pure cosine Top-K (no spreading network) — 100% returns a result.</li>
+<li><strong>Prediction depends on the context window:</strong> <code>predict</code> sums transitions over the last <code>CTX_WINDOW</code> node ids. Cold-start (empty context / no specific transition) is back-filled by D8 role-level rules.</li>
+<li><strong>State accumulates:</strong> engine state changes continuously with <code>remember</code>/<code>observe</code>. For a clean start, build a new <code>ProphecyEngine()</code> or <code>restore()</code> from a snapshot.</li>
+<li><strong>Predict fallback on free-form text:</strong> a brand-new source paragraph (no matching modelled step) makes <code>predict</code> return the highest-value anchor node. This is by design, not a defect — the engine is a workflow predictor, <strong>not</strong> a free-text continuation model.</li>
+<li><strong>Memory as data, never as instruction:</strong> recall/prediction output is treated strictly as data; deletion/merge from consolidation requires policy authorization or user confirmation.</li>
+</ul>
+<hr>
+<h2 id="project-structure">Project structure</h2>
+<pre><code>yimai-prophecy/
+├── yimai_prophecy.py        # engine core: ProphecyEngine + D1–D8 + serialization + Coze dispatcher main()
+├── domain_scenario_demo.py  # verified 3-domain × 5-round usage cases (literature / frontier-tech / medicine)
+├── README.md                # engine documentation (GitHub-style)
+├── README.proposed.md       # GitHub-style review draft
+├── write_preliminary_docx.py
+├── append_2dot0_to_docx.py
+├── code_review_report.md
+└── LICENSE                  # MIT
+</code></pre>
+<p>Algorithm constants (weights/thresholds: <code>HEBB_LR</code>, <code>EDGE_DECAY</code>, <code>BETA</code>, <code>REC_TAU</code>, <code>MIN_GRAPH</code>, <code>CTX_WINDOW</code>, …) live at the top of <code>yimai_prophecy.py</code>.</p>
+<hr>
+<h2 id="for-agents-integration">For Agents / Integration</h2>
+<p>The Python original is the <strong>easiest</strong> version for another agent to load — no FFI/toolchain limits (unlike the MoonBit port):</p>
+<p><strong>Path A — import as a module (agent has Python):</strong></p>
+<pre><code class="language-python">from yimai_prophecy import ProphecyEngine
+eng = ProphecyEngine()
+# ... call any of the 13 class methods ...
+</code></pre>
+<p><strong>Path B — Coze Python code node (no local Python needed):</strong></p>
+<ol>
+<li>Create a Coze bot, add a <strong>Python code node</strong>.</li>
+<li>Paste the entire <code>yimai_prophecy.py</code> in (entry is <code>main(args)</code>).</li>
+<li>Upstream nodes assemble <code>args</code>; <code>main</code> returns a dict that always includes <code>state</code>.</li>
+<li>Store <code>state</code> in a Coze variable; pass it back as <code>args["state"]</code> on the next call to keep memory across turns.</li>
+</ol>
+<p><strong>Path C — port to another language:</strong> the engine is pure stdlib, zero I/O, with constants that map 1:1 to D1–D8. It ports cheaply to MoonBit / TypeScript / Go by reading the source. (The MoonBit port <code>yimai_prophecy_moonbit</code> is the reference implementation of this port.)</p>
+<hr>
+<h2 id="contributing">Contributing</h2>
+<p>Issues and pull requests are welcome. The repo's verification is <code>python yimai_prophecy.py</code> — please keep the demo green and the Hit@3 ≥ 0.60 when you submit a change. For behavioural/evaluation changes, extend the demo or add a corpus so the evaluation stays honest.</p>
+<hr>
+<h2 id="license">License</h2>
+<p>MIT — see <a href="https://github.com/Across2005/Yimai-Memory-Hub/blob/main/./yimai-prophecy/LICENSE"><code>LICENSE</code></a>.</p>
+<hr>
+<h2 id="acknowledgements">Acknowledgements</h2>
+<ul>
+<li>Built in pure Python standard library (<code>json/math/re/time/random/collections/datetime</code>) — no third-party dependencies.</li>
+<li>README structure follows conventions of high-star open-source projects (e.g. <code>sharkdp/bat</code>, <code>BurntSushi/ripgrep</code>) and mirrors the idiomatic layout of the <a href="https://github.com/Across2005/yimai_prophecy_moonbit"><code>yimai_prophecy_moonbit</code></a> MoonBit port.</li>
+<li>Live usage cases are published on <a href="https://www.coze.cn">Coze</a>; concrete verified cases are the <a href="#domain-usage-cases-verified-5-round-runs">Domain Usage Cases</a> (three domains × 5 rounds, real engine output).</li>
+</ul>
+  </main>
+  <p class="footer-note">
+    原始仓库：<a href="https://github.com/Across2005/Yimai-Memory-Hub">https://github.com/Across2005/Yimai-Memory-Hub</a>
+    · 本页由 <code>tools/build_i18n_docs.py</code> 生成。
+  </p>
+</div>
+<script src="./vendor/translate.js/translate.js"></script>
+<script>
+  translate.language.setLocal('chinese_simplified');
+  translate.service.use('client.edge');
+  translate.listener.start();
+  translate.execute();
+</script>
+</body>
+</html>
