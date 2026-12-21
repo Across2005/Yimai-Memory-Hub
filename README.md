@@ -39,7 +39,7 @@
 - **What it does**: translate.js is an open-source, web-oriented AI i18n plugin (npm: `i18n-jsautotranslate`). With a few lines of JavaScript it scans the DOM and translates a Chinese page into 100+ languages—no page rewrite, no language configuration files, no API key required. It supports browser-language detection, term/region customization, cached preloading, SEO-friendly rendering, and private deployment.
 - **Open-source license**: **MIT License** (Copyright (c) 2025 xnx3) — permanently free and open source, allowing use, modification, distribution, and commercial use; the upstream license text is kept at `docs/vendor/translate.js/LICENSE`.
 - **Upstream repository**: <https://github.com/xnx3/translate> (Gitee mirror: <https://gitee.com/mail_osc/translate>)
-- **How this repository integrates it**: `docs/index.html` is generated from `README.md` by `tools/build_i18n_docs.py`; the page loads the local copy `docs/vendor/translate.js/translate.js` with source language `chinese_simplified` and the `client.edge` channel. Once GitHub Pages is enabled for the `/docs` directory, readers can switch languages from the selector at the bottom of the page. Re-run `python tools/build_i18n_docs.py` after updating the README.
+- **How this repository integrates it**: `docs/index.html` is generated from `README.md` by `tools/build_i18n_docs.py`; the page loads the local copy `docs/vendor/translate.js/translate.js` with source language `chinese_simplified` and the `client.edge` channel. Once GitHub Pages is enabled for the `/docs` directory, readers can switch languages from the "🌐 语言 / Language" menu at the top right of the page. Re-run `python tools/build_i18n_docs.py` after updating the README.
 
 ## Features
 
